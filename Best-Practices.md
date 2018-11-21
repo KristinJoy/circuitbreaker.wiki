@@ -1,4 +1,4 @@
-# **Best Practices for PicRace**
+# **Best Practices for Circuit Breaker**
 
 ### PicRace is going to function mainly as a Mobile-First app.  It will be necessary to keep that in mind as new design elements and functionalities are created.  
 
