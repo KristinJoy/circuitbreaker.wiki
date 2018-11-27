@@ -6,7 +6,7 @@
 
 **Challenges:** Items to be completed within a Circuit.
 
-**Task:** Items to completed within challenges.
+**Task:** Items to completed within challenges. For the MVP, it will be either 'go to a location' or 'find an object'.
 
 **Single Player:** An individual completing a Circuit.
 
