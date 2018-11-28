@@ -8,7 +8,7 @@
 
           let newVar = "This is the way we do it."
 
-* Database names will be camelCase, as MongoDB runs on JavaScript.
+* Database names will be lowercase
 
 * Global variables and environment variables will be entirely 'CAPITALIZED'
 
