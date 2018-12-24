@@ -83,7 +83,7 @@ it returns a 200 HTTP status code and the user's information
 > The User's information can be used to call the GameProvider updateGame() method at that point to reflect the new user session's game
 #### update
 The `update` route takes a userId and returns a user and circuit object that correspond to that userId and the current_circuit_id of that user. It accepts a request body that looks like `req = {userId: '12ljkflkj3iodsods'}` and returns a `res.user` to set the `<GameProvider>` user state and a `res.circuit` to set the `<GameProvider>` circuit state.
-The update route is also located in the `<GameProvider>`'s `updateGame(userId)` method (as well as the `updateGameAndSetScreen(userId, screenName)` method) so it can be accessed through those (game) calls. Further, the updateUser(userId) and updateCircuit(userId) both access `getUser` and `updateCircuit` accordingly.
+The update route is also located in the `<GameProvider>`'s `updateGame(userId)` method (as well as the `updateGameAndSetScreen(userId, screenName)` method) so it can be accessed through those (game) calls. Further, the updateUser(userId) and updateCircuit(userId) both access [`getUser`](https://github.com/KristinJoy/circuitbreaker/blob/master/routes/getUser.js) and [`updateCircuit`](https://github.com/KristinJoy/circuitbreaker/blob/master/routes/updateCircuit.js) accordingly.
 #### submitChallenge
 // TODO
 
