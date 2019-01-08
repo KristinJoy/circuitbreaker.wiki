@@ -1,9 +1,8 @@
 # Welcome to the Circuit Breaker wiki!
 
-## **MVP:** Two users in a lobby, who can take a picture or register a geolocation point to win or lose.
+## **MVP:** A single player game where the player can take a picture at a specific geolocation point to win.
 
-This is a transreality, mobile-first game where players capture and verify benchmarked tasks. Using mobile devices, individuals and/or teams compete to be the first to complete a randomized list of activities, which may include one, or a mixture of the following tasks: taking a selfie with a certain object; checking-in within a radius of a specified geolocation; or photographing an object at a given location. 
-
+This is a transreality, mobile-first game where players capture and verify benchmarked tasks. Using mobile devices, individuals compete to be the first to complete a randomized list of challenges. The challenges consist of taking a selfie with a certain object within a radius of a specified geolocation.
 ### **Project Roles:**
 
 **Back-End and Database Developers:** Jamie Iguchi and Joel Wilson
